@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3543fe2a-6451-4ae3-a5e3-6f540a56004b",
+    "name": "Olanrewaju Alawiye",
+    "role": "Student",
+    "gender": "Male",
+    "age": 56,
+    "isMarried": "true"
+  },
+  {
+    "id": "9e2cfc17-5107-477c-afb2-cc9cb6d9a9e3",
+    "name": "steph Ade",
+    "role": "Student",
+    "gender": "Female",
+    "age": 30,
+    "isMarried": "false"
+  },
+  {
+    "id": "f67e9317-3935-4de0-b460-458d3a626bc3",
+    "name": "Ginika Idim",
+    "role": "Student",
+    "gender": "Female",
+    "age": 35,
+    "isMarried": "false"
+  },
+  {
+    "id": "f1904e00-419f-476a-bfa2-d26649348ebe",
+    "name": "Gold Testimony",
+    "role": "Student",
+    "gender": "Male",
+    "age": 15,
+    "isMarried": "false"
+  },
+  {
+    "id": "5f210e3e-90b6-4ebf-979a-fe42aaf83aa8",
+    "name": "Godwin Kalu",
+    "role": "Student",
+    "gender": "Male",
+    "age": 65,
+    "isMarried": "true"
+  }
+]
